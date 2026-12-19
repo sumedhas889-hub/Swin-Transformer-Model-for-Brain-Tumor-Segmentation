@@ -89,7 +89,6 @@ Brain-Tumor-Segmentation/
 
 This project explores the integration of transformer-based contextual learning and edge-aware feature extraction for improved brain tumor segmentation in medical imaging.
 
-
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+## Author
+Sumedha Sharma
 
